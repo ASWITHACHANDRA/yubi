@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
 **Candidate Name:** Edupuganti Aswitha Chandra  
-**Institution & Roll Identifier:** VIT-AP | 23BCE9714  
-**GitHub Repository Link:** https://github.com/ASWITHACHANDRA/yubi-1  
-**Target Commit Hash:** b1d579197bc85b7f41b74047ea7eb38181c13f56
+**Institution & Roll Identifier:** VIT-AP | 23BCE9744  
+**GitHub Repository Link:** https://github.com/ASWITHACHANDRA/yubi  
+**Target Commit Hash:** e095f8cb2419a7ac67e8664f4286003a8ea1f99d
 
 ## 1. Problem Definition
 Fixed-income pricing in institutional platforms requires exact determinism, strict adherence to market conventions, and fast portfolio throughput. Standard floating-point arithmetic introduces rounding drift, while naive schedules fail on stubs, leap years, step-up coupons, and amortization. Additionally, primary bond distribution depends on investor price elasticity of demand to determine market-clearing yields and prices.
